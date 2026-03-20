@@ -1,0 +1,58 @@
+header {
+  background-color: rgb(2, 90, 64);
+  color: white;
+  text-align: center;
+  font-size: 20px;
+  padding: 3%;
+  font-family: "Franklin Gothic Light";
+}
+
+
+
+.formUser {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 10px;
+  margin-top: 2%;
+}
+
+img {
+  width: 100px;
+  height: 200px;
+  object-fit: contain;
+  transition: all 0.2s;
+}
+
+img:hover {
+  transform: scale(1.2);
+}
+
+.allUsers {
+  display: flex;
+  margin-top: 15px;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  /* background-color: aquamarine; */
+}
+
+.user {
+  /* background-color: gray; */
+  background-color: antiquewhite;
+  display: flex;
+  flex-direction: row;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 4px black;
+}
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 12px;
+  font-size: 13px;
+  color: white;
+  background-color: rgb(2, 90, 64); 
+}
